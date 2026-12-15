@@ -3,7 +3,7 @@
 
 package:
   name: r-shinytoastr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: df903fb69a747f806a20396f63a0686b61b6bc410be0789235985a9594278efd
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
